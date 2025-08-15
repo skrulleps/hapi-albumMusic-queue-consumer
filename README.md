@@ -102,8 +102,8 @@ This service is designed to work with the Hapi Album API. It expects:
 - Valid email addresses in the `targetEmail` field
 - Proper database schema with playlists, users, and collaborations tables
 
-### RabbitMQ Producer
-This consumer service works in conjunction with the RabbitMQ producer available at:
+    ### RabbitMQ Producer
+    This consumer service works in conjunction with the RabbitMQ producer available at:
 **https://github.com/skrulleps/dicoding-openmusic-BE**
 
 The producer is responsible for sending playlist export requests to the queue that this consumer processes.
